@@ -13,8 +13,9 @@ never leave your computer, with Aicser Cloud one click away when you need it.
 
 ---
 
-This repository hosts the official **installers** for Aicser Desktop on Windows, macOS and Linux. It holds
-release files only; the application source code is not published here.
+This repository hosts the official **installers** for Aicser Desktop on Linux. The Windows version is
+coming soon to the Microsoft Store, and macOS is coming later. This repository holds release files only; the
+application source code is not published here.
 
 ## Contents
 
@@ -36,12 +37,11 @@ under **Assets**, download the file for your system:
 
 | System                          | File                              | Notes                                       |
 | ------------------------------- | --------------------------------- | ------------------------------------------- |
-| **Windows** (recommended)       | `Aicser_<version>_x64-setup.exe`  | Standard installer for most users           |
-| Windows (IT deployment)         | `Aicser_<version>_x64_en-US.msi`  | For managed installs (Intune, Group Policy) |
-| **macOS** (Apple silicon/Intel) | `Aicser_<version>_universal.dmg`  | One download for every Mac                  |
 | **Linux** (Ubuntu, Debian)      | `Aicser_<version>_amd64.deb`      | Install with your package manager           |
 | Linux (Fedora, RHEL)            | `Aicser-<version>-1.x86_64.rpm`   | Install with your package manager           |
 | Linux (any distribution)        | `Aicser_<version>_amd64.AppImage` | Portable, no installation needed            |
+
+**Windows**: coming soon to the Microsoft Store.
 
 Files ending in `.sig`, `.tar.gz` or named `latest.json` are used by the built-in updater. You do not need
 to download them.
@@ -53,7 +53,6 @@ Releases marked **Pre-release** are previews for testing and may be less stable.
 | System  | Minimum                                                                  |
 | ------- | ------------------------------------------------------------------------ |
 | Windows | Windows 10 or 11, 64-bit (x64)                                           |
-| macOS   | macOS 10.15 Catalina or later, Apple silicon or Intel                    |
 | Linux   | 64-bit (x86_64), Ubuntu 22.04 or later or equivalent, with WebKitGTK 4.1 |
 
 Recommended: 8 GB of memory and 1 GB of free disk space, plus room for the data you work with locally.
@@ -63,16 +62,7 @@ An internet connection is needed only for Aicser Cloud features, sign-in and upd
 
 ### Windows
 
-1. Download `Aicser_<version>_x64-setup.exe`.
-2. Open it and follow the steps. If Microsoft Edge WebView2 is missing, the installer adds it
-   automatically.
-3. Start **Aicser** from the Start menu.
-
-### macOS
-
-1. Download `Aicser_<version>_universal.dmg` and open it.
-2. Drag **Aicser** into the **Applications** folder.
-3. Start **Aicser** from Applications or Launchpad.
+Coming soon to the Microsoft Store, which will install the app and keep it up to date.
 
 ### Linux
 
@@ -141,7 +131,7 @@ Plans are bought and managed inside the app. Paid plans keep working offline for
 
 - **Your local files stay on your computer.** Aicser reads a private copy for analysis and never changes
   or uploads the originals.
-- **Credentials are kept in your system's secure storage** (Windows Credential Manager, macOS Keychain or
+- **Credentials are kept in your system's secure storage** (Windows Credential Manager or
   the Linux Secret Service), never in plain files.
 - **Nothing is sent without your action.** Local features work fully offline. Cloud features connect only
   to Aicser servers once you sign in; Ask with your own key sends your question and the needed query
@@ -156,7 +146,6 @@ Aicser website.
 ## Uninstalling
 
 - **Windows**: Settings › Apps › Installed apps › **Aicser** › Uninstall.
-- **macOS**: drag **Aicser** from Applications to the Trash.
 - **Linux**: `sudo apt remove aicser` (Debian/Ubuntu), `sudo dnf remove aicser` (Fedora/RHEL), or delete the
   AppImage file.
 
@@ -166,8 +155,6 @@ Uninstalling keeps your local workspace so you can pick up where you left off af
 
 | Problem                                   | What to do                                                                                                               |
 | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Windows shows "Windows protected your PC" | Make sure the file came from this repository, then select **More info** › **Run anyway**.                                |
-| macOS says the app "can't be opened"      | Make sure the file came from this repository, then open System Settings › Privacy & Security and select **Open Anyway**. |
 | Linux AppImage does not start             | Make it executable (`chmod +x`). On newer Ubuntu releases, install `libfuse2`.                                           |
 | Cloud features say you are offline        | Check your internet connection, proxy or firewall. Local features keep working.                                          |
 | Signed out after an update                | Sign in again from Settings › Account. Your local workspace is not affected.                                             |
